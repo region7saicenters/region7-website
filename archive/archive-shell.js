@@ -9,7 +9,7 @@
     'saispiritualeducation.net'
   ]);
 
-  for (const link of document.querySelectorAll('main a[href]')) {
+  for (const link of document.querySelectorAll('main a[href], dialog a[href]')) {
     let url;
     try {
       url = new URL(link.href, location.href);

@@ -32,3 +32,5 @@
 @media (max-width: 700px) {
   .archiveNotice { grid-template-columns: 1fr; }
 }
+
+.archiveIndex{max-width:78ch;margin:0 auto;padding:20px 0 44px;color:#254940}.archiveIndex section{scroll-margin-top:8rem;padding:16px 0;border-top:1px solid #d9cec0}.archiveIndex h2{margin:0 0 6px;font:500 30px/1.2 var(--serif,Georgia)}.archiveIndex ul{padding-left:22px}.archiveIndex a{color:#155849;text-underline-offset:.16em}.archiveIndex li{margin-block:6px}
