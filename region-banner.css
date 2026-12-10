@@ -1,0 +1,71 @@
+/* Shared dimensions; the minimum allows text zoom to expand a banner. */
+body.proposed .regionHero{--ink:#103a33;--hero-size:260px;position:relative;isolation:isolate;background:var(--ink);color:#fff9eb;border-bottom:1px solid #b99d68;overflow:hidden;box-sizing:border-box;padding:0}
+body.proposed .regionHero .rhInner{width:min(89%,1180px);min-height:var(--hero-size);margin-inline:auto;display:flex;align-items:center;box-sizing:border-box;padding-block:18px}
+.rhPicture{position:absolute;top:0;right:0;bottom:0;width:min(47%,630px);z-index:-1}
+.rhPicture img{width:100%;height:100%;display:block;object-fit:cover;object-position:var(--portrait-focus);mask-image:linear-gradient(to right,transparent,#000 30%)}
+.regionHero.portrait-left .rhPicture{left:0;right:auto}.regionHero.portrait-left img{mask-image:linear-gradient(to left,transparent,#000 30%)}
+.rhText{width:56%;max-width:710px}.portrait-left .rhInner{justify-content:flex-end}.portrait-left .rhText{padding-left:3%;box-sizing:border-box}
+body.proposed .regionHero h1{margin:0;color:#fff9eb;letter-spacing:-.025em;text-transform:none;font:500 clamp(42px,4.3vw,66px)/1.01 var(--serif);text-wrap:balance}
+body.proposed .regionHero figure{margin:13px 0 0;padding:0;border:0}
+body.proposed .regionHero blockquote{margin:0;border:0;background:none;padding:0;color:#fff4d9;max-width:44ch;font:500 clamp(21px,1.85vw,28px)/1.22 var(--serif)}
+body.proposed .regionHero figcaption{margin:8px 0 0;padding:0;font:400 14px/1.4 var(--grotesk);text-align:inherit}
+body.proposed .regionHero figcaption a{color:#eed3a3;text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:.2em}
+.regionHero .rhKicker{color:#f3ce94;font:500 12px/1.3 var(--grotesk);letter-spacing:.09em;text-transform:uppercase;margin:0 0 9px}
+body.proposed .rhAfter{width:min(89%,1180px);margin:0 auto;padding:17px 0;display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap}
+body.proposed .rhAfter p{margin:0;font:400 17px/1.45 var(--grotesk);max-width:75ch}.rhAfter a{color:#075649;text-decoration:underline !important;text-underline-offset:3px}
+body.proposed .rhAfter h2{margin:0;font:500 28px/1.2 var(--serif);color:#153f37}.rhAfter.visitWelcome{border-bottom:1px solid #d5c7ac}
+@media(max-width:650px){
+ body.proposed .regionHero{--hero-size:260px}
+ .rhPicture{width:43%}.rhPicture img{mask-image:linear-gradient(to right,transparent,#000 21%)}.regionHero.portrait-left img{mask-image:linear-gradient(to left,transparent,#000 21%)}
+ .rhText{width:64%}.portrait-left .rhText{padding-left:3%}
+ body.proposed .regionHero h1{font-size:clamp(31px,7.3vw,44px)}
+ body.proposed .regionHero blockquote{font-size:clamp(18px,4.5vw,21px)}body.proposed .regionHero figcaption{font-size:13px}
+ body.proposed .rhAfter{gap:6px 16px}
+}
+body.proposed .tab-panel .intro7{padding:22px 0 15px;background:transparent;color:#163f36}
+body.proposed .tab-panel .intro7 h2{font:500 clamp(30px,3vw,42px)/1.12 var(--serif);margin:0 0 5px;color:#163f36}
+body.proposed .tab-panel .intro7 .rd-hero-lead{color:#354e48;font:400 17px/1.45 var(--grotesk);margin:0}
+.hero-about .rhText{text-align:center}.hero-about blockquote{margin-inline:auto!important}
+@media(prefers-contrast:more){.regionHero .rhPicture img{mask-image:none}.regionHero .rhText{background:var(--ink)}}
+.principlesTrail{margin:14px 0 22px;padding:12px 0;border-block:1px solid #d9cbae;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px}
+body.proposed .principlesTrail a{font:400 16px/1.4 var(--grotesk);color:#075448;text-decoration:underline!important;text-underline-offset:3px}body.proposed .principlesTrail .ptTitle{font-weight:600;color:#183f36}
+@media(max-width:650px){.principlesTrail{display:grid;gap:5px}}
+
+/* The directory remains a link. The adjacent disclosure opens its child pages. */
+#primary-nav .finderMenu{display:flex;align-items:center;position:relative;gap:1px}
+.finderDisclosure{position:static;margin:0;padding:0;border:0;background:none}
+.finderDisclosure summary{display:grid;place-items:center;cursor:pointer;list-style:none;min-width:32px;min-height:40px;color:#16463e;border-radius:4px}
+.finderDisclosure summary::-webkit-details-marker{display:none}
+.finderDisclosure summary span{display:block;width:7px;height:7px;transform:translateY(-2px) rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0}
+.finderDisclosure[open] summary span{transform:translateY(2px) rotate(225deg)}
+.finderDisclosure summary:is(:hover,:focus-visible){color:#824015;background:#f0eadc}.finderDisclosure summary:focus-visible{outline:2px solid #824015;outline-offset:1px}
+.finderChildren{position:absolute;top:100%;left:-12px;min-width:154px;z-index:3;background:#fffdf7;border:1px solid #d3c7b3;border-radius:0 0 5px 5px;box-shadow:0 5px 10px #193b3015}
+body.proposed #primary-nav .finderChildren a{display:block;padding:12px 16px;line-height:1.3;font-size:16px}
+body.proposed #primary-nav .finderChildren a:after{display:none}
+body.proposed #primary-nav .finderChildren a:is(:hover,:focus-visible,[aria-current="page"]){color:#824015;background:#f5f0e6}
+body.proposed .mast.site-header:has(.finderDisclosure[open]){z-index:1100}
+@media(max-width:960px){#primary-nav .finderMenu{display:grid;grid-template-columns:minmax(0,1fr) 44px}#primary-nav .finderMenu>details{display:contents}#primary-nav .finderDisclosure summary{grid-column:2;grid-row:1;min-width:44px;min-height:44px}#primary-nav .finderChildren{position:static;grid-column:1/-1;border:0;border-left:2px solid #c9a768;border-radius:0;box-shadow:none;margin:0 0 5px 6px}body.proposed #primary-nav .finderChildren a{padding:10px 13px}}
+body.proposed #primary-nav .activityChildren{min-width:218px}
+body.proposed #primary-nav .activityChildren a{padding:9px 16px 9px 24px}
+body.proposed #primary-nav .activityChildren a:first-child{font-weight:600;padding-left:16px;border-bottom:1px solid #d9d4c4}
+@media(max-width:960px){body.proposed .mast.is-nav-open #primary-nav{max-height:calc(100dvh - var(--menu-top,104px));overflow-y:auto;overscroll-behavior:contain}body.proposed #primary-nav .activityChildren{min-width:0}body.proposed #primary-nav .activityChildren a{min-height:44px;padding-block:10px}}
+body.proposed #primary-nav .aboutChildren{min-width:210px}
+@media(max-width:960px){body.proposed #primary-nav .aboutChildren{min-width:0}}
+
+/* Hero source citations: author as text, linked source title, compact responsive wrap. */
+body.proposed .regionHero figcaption{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.45rem;row-gap:.1rem}
+body.proposed .regionHero figcaption .citation-speaker{white-space:nowrap}
+body.proposed .regionHero figcaption cite{display:block;min-width:0;font-style:normal}
+body.proposed .regionHero figcaption .citation-speaker+cite::before{content:"·";margin-right:.45rem}
+body.proposed .regionHero figcaption a{color:#eed3a3;text-decoration:none!important;overflow-wrap:anywhere}
+body.proposed .regionHero figcaption a:is(:hover,:focus-visible){text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.2em}
+body.proposed .regionHero figcaption a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:540px){body.proposed .regionHero figcaption{display:block}body.proposed .regionHero figcaption cite{margin-top:2px}}
+
+/* Quotations in the body of a page share a type scale, rule and citation. */
+body.proposed figure.teachingQuote{margin:18px 0 22px;padding:2px 0 2px 16px;border-inline-start:2px solid #b99b64;max-width:70ch}
+body.proposed .teachingQuote blockquote{margin:0;padding:0;border:0;color:#184738;font:500 clamp(23px,2.4vw,32px)/1.22 var(--serif)}
+body.proposed .teachingQuote figcaption{margin:7px 0 0;color:#40554c;font:400 14px/1.45 var(--grotesk)}
+body.proposed .teachingQuote cite{font-style:normal}
+body.proposed .teachingQuote cite a{color:#195748;text-decoration:none!important}
+body.proposed .teachingQuote cite a:is(:hover,:focus-visible){text-decoration:underline!important}

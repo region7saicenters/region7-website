@@ -1,0 +1,29 @@
+.homeQuiet main{background:#fbf8ef;color:#193e36}
+.homeQuiet .welcomePortrait{position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;min-height:clamp(425px,38vw,555px);background:#103b33;color:#fff9ec;padding:0;border-bottom:1px solid #c6a56c}
+.welcomePhoto{position:absolute;inset:0 0 0 auto;width:57%;z-index:-1}
+.welcomePhoto img{height:100%;width:100%;display:block;object-fit:cover;object-position:center 32%;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+.homeQuiet .welcomeWords{width:min(87%,1160px);margin:0 auto;padding:32px 0}
+.homeQuiet .welcomeEyebrow{font:500 12px/1.3 var(--grotesk);letter-spacing:.15em;text-transform:uppercase;color:#e9cea0;margin:0 0 18px}
+.homeQuiet .welcomeWords h1{font:500 clamp(70px,7.3vw,107px)/.91 var(--serif);letter-spacing:-.035em;margin:0;color:#fff9ed;text-transform:none}
+.homeQuiet .welcomeWords h1 a{color:inherit;text-decoration:none!important}
+.homeQuiet .welcomeWords h1 a:focus-visible{outline:2px solid #f6d49c;outline-offset:5px}
+.homeQuiet .welcomeAuthor{margin:13px 0 23px;font:500 19px/1.2 var(--serif);color:#f5dcb2}
+.homeQuiet .welcomeInvitation{font:400 clamp(16px,1.35vw,20px)/1.48 var(--grotesk);color:#fbf5e9;max-width:41%;margin:0;text-wrap:pretty}
+.homeQuiet .welcomeStory{max-width:1120px;width:87%;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(45px,7vw,112px);padding:clamp(34px,4.5vw,67px) 0}
+.homeQuiet .welcomeStory h2{font:500 clamp(32px,3.2vw,47px)/1.1 var(--serif);color:#153e34;letter-spacing:-.025em;margin:0 0 12px}
+.homeQuiet .welcomeReading p{font:400 18px/1.55 var(--grotesk);color:#334940;margin:0 0 16px}
+.homeQuiet .welcomeReading a{color:#195748;text-decoration:underline!important;text-underline-offset:.17em;text-decoration-thickness:1px!important}
+.homeQuiet .welcomeReading a:is(:hover,:focus-visible){color:#864a20}
+.homeQuiet .welcomeReading form{display:flex;max-width:475px;gap:6px;flex-wrap:wrap}
+.homeQuiet .welcomeReading input{flex:1 1 180px;min-width:0;width:auto;background:white;border:1px solid #9da99b;padding:10px 12px;border-radius:4px;font:400 16px/1.3 var(--grotesk);color:#163c33}
+.homeQuiet .welcomeReading button{padding:10px 17px;min-height:44px;border:0;border-radius:4px;background:#174f42;color:white;font:500 16px/1.3 var(--grotesk);cursor:pointer}
+.homeQuiet .welcomeReading button:hover{background:#276953}
+@media(max-width:750px){.homeQuiet .welcomeStory{grid-template-columns:1fr;gap:25px}.homeQuiet .storySecond{border-top:1px solid #d8cebc;padding-top:23px}}
+@media(max-width:600px){.homeQuiet .welcomePortrait{min-height:385px}.homeQuiet .welcomeWords{padding:24px 0}.welcomePhoto{width:60%;bottom:20%}.welcomePhoto img{object-position:53% 25%;mask-image:linear-gradient(to bottom,#000 73%,transparent),linear-gradient(90deg,transparent,#000 22%);mask-composite:intersect}.homeQuiet .welcomeWords h1{font-size:clamp(57px,12vw,75px)}.homeQuiet .welcomeAuthor{font-size:18px;margin:12px 0 36px}.homeQuiet .welcomeInvitation{max-width:100%;width:36ch;text-shadow:0 1px 4px #0f332b;font-size:16px}.homeQuiet .welcomeReading p{font-size:17px}.homeQuiet .welcomeWords .welcomeEyebrow{margin-bottom:19px}.homeQuiet .welcomeStory{width:88%}}
+.homeQuiet .welcomeReading .field-label-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){.welcomePhoto{width:53%}.welcomePhoto img{object-position:58% 25%}.homeQuiet .welcomeReading form{display:grid;grid-template-columns:minmax(0,1fr) auto}.homeQuiet .welcomeReading input{width:100%;box-sizing:border-box}}
+@media(max-width:380px){.homeQuiet .welcomeReading form{grid-template-columns:1fr}.homeQuiet .welcomeReading button{justify-self:start}}
+
+.homeQuiet .welcomeFirst{margin:0 0 16px;color:#f7e3bd;font:500 clamp(21px,2.1vw,31px)/1.2 var(--serif)}
+
+.homeQuiet .welcomeWords h1{font-size:clamp(38px,5.5vw,83px)}.homeQuiet .welcomeWords h1 a{white-space:nowrap}@media(max-width:600px){.homeQuiet .welcomeWords h1{font-size:clamp(26px,6.2vw,38px)}.homeQuiet .welcomeInvitation{max-width:83%}.homeQuiet .welcomeWords{padding-top:72px}}

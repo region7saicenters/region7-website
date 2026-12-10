@@ -1,0 +1,226 @@
+.proposed .mast .identity>span{display:block}
+.proposed .mast .identity small{border:0;padding:0;margin-top:6px;white-space:normal;font-size:16px}
+.proposed .mast .identity small b{display:inline;margin-right:9px;font-size:14px}
+.proposed .mast .identity small b:after{content:none}
+.proposed .mast nav ul{max-width:810px}
+.proposed .mast .identity{padding:8px 0 11px}
+.proposed .mast nav a{padding:13px 0}
+.proposed .space7{padding-block:36px}
+.proposed .intro{min-height:330px}
+.proposed .welcome p{margin:14px 0 20px}
+.proposed .local7{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:center}
+.local7 h2{font-size:36px}.local7 p{margin-top:8px}
+.local7 label{display:block;font-size:16px;font-weight:500;margin-bottom:7px}
+.local7 form div{display:flex;gap:8px}.local7 input,.local7 button{padding:12px 15px;font:16px var(--grotesk);border:1px solid #aabfb8;border-radius:7px;min-width:0}
+.local7 input{flex:1}.local7 button{background:#065149;color:white;border:0;cursor:pointer;font-weight:500}
+.wing7{width:100%;aspect-ratio:1.58;display:block;object-fit:cover;border-radius:10px}
+.proposed .paths7{margin-top:22px}.proposed .foot7{display:flex;flex-wrap:wrap;gap:24px}
+.proposed .discover7{border-top:1px solid #ddd3c4;grid-template-columns:34% 1fr;gap:5%}
+.proposed .discover7 img{aspect-ratio:1;object-position:center 33%}
+.proposed .intro7,.proposed .compact7,.portal7,.quick7{padding:26px 0 12px;width:89%;max-width:1180px;margin:auto;color:#123f39}
+.proposed .intro7 .rd-wrap{width:auto;max-width:none}
+.proposed .intro7 h1,.proposed .compact7 h1{font:600 clamp(36px,4vw,52px)/1.1 var(--serif);letter-spacing:-.025em;margin:0 0 8px;color:#123f39}
+.proposed .intro7 .rd-hero-lead,.compact7 p,.proposed .team7 p{color:#395853;font:400 17px/1.5 var(--grotesk);margin:4px 0 10px;max-width:800px}
+.compact7 nav,.quick7,.proposed .visit-paths{display:flex;flex-wrap:wrap;gap:10px 25px}
+.compact7 nav{margin:15px 0 0}
+.proposed .compact7 a,.proposed .team7 a,.proposed .mail7,.quick7 a,.portal7 a{color:#066359;text-decoration:underline;text-underline-offset:3px}
+.proposed .rd-sec,.proposed .visit-block{padding-block:30px}
+.proposed .sx-contacts{padding:15px 0;background:none}
+.proposed .sx-contacts .rd-wrap{width:89%;max-width:1180px}
+.proposed .team7{display:flex;gap:4px 22px;align-items:baseline;flex-wrap:wrap;padding-bottom:8px;border-bottom:1px solid #cfbe9f}
+.proposed .team7 h2,.compact7 h2{font:600 32px/1.2 var(--serif);color:#103d38;margin:0;letter-spacing:-.02em}
+.proposed .team7 p{margin:0;font-size:16px}
+.proposed .people7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:0;padding:0;list-style:none}
+.person7{min-width:0;padding:13px 0;border-bottom:1px solid #dfdfd3}
+.personInfo7{display:flex;flex-direction:column;gap:2px;font:400 15px/1.36 var(--grotesk);color:#465d58;overflow-wrap:anywhere}
+.personInfo7 strong{font-size:18px;font-weight:500;color:#133e3b}.mail7{width:fit-content;max-width:100%;padding:2px 0}
+.portal7{padding:13px 0 32px}.compact7 h2{margin-top:24px}
+.dates7{margin:12px 0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.proposed .dates7 .event-row{padding:14px;display:block;margin:0;border:1px solid #cfded5;background:#f2f7f2;border-radius:8px}.dates7 .event-date{display:none}.dates7 p:not(.next-label){display:none}.dates7 h3{font:600 24px/1.2 var(--serif);margin:0}.dates7 .next-label{font-size:15px;color:#745329}
+.proposed .tabbar{position:static}.proposed .quick7{padding-top:0}
+@media(max-width:960px){
+.proposed .mast .identity small{font-size:13px}.proposed .mast .identity small b{font-size:12px}
+.proposed .people7{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proposed .local7{grid-template-columns:1fr;gap:16px}.proposed .space7{padding-block:26px}
+}
+@media(max-width:760px){
+.proposed .discover7,.dates7{grid-template-columns:1fr;gap:14px}.proposed .discover7 img{aspect-ratio:1.42}
+.proposed .mast .identity small b{display:block;font-size:11px}.proposed .mast .identity small{font-size:12px}
+.proposed .local7 h2{font-size:31px}.local7 input,.local7 button{padding:11px 9px}.local7 button{font-size:14px}
+.proposed .compact7 nav,.quick7{gap:10px 17px;font-size:15px}
+.proposed .dates7 .event-row{padding:10px 14px}.proposed .dates7 .next-label{margin:0 0 4px}.proposed .team7 h2{font-size:28px}
+.proposed .foot7{gap:12px}.proposed .people7{grid-template-columns:1fr}
+.proposed .person7{padding:10px 0}.personInfo7{gap:0}
+}
+.proposed .intro7 .rd-wrap,.proposed .sx-contacts .rd-wrap{padding-inline:0}
+.proposed .team7{margin:0}
+.proposed .tabbar .tabbar-inner{flex-wrap:wrap;justify-content:center;height:auto;overflow:visible}
+.proposed .tabbar{height:auto;mask-image:none;overflow:visible}
+.proposed .tabbar::after,.proposed .tabbar::before{display:none}
+@media(max-width:760px){
+.proposed .tabbar .tabbar-inner{padding:6px 8px;gap:3px;mask-image:none;-webkit-mask-image:none}
+.proposed .tabbar .tab{font-size:14px;min-height:41px;padding:9px 12px}
+.proposed .team7{margin:0}
+}
+
+/* Local preview. Use the same activity images in the calendar and the directory of programs. */
+.proposed .photoIntro{display:grid;grid-template-columns:minmax(0,1fr) clamp(182px,21vw,282px);align-items:center;gap:clamp(16px,3vw,48px)}
+.proposed .pagePhoto{width:100%;height:clamp(128px,12vw,164px);object-fit:cover;border-radius:10px;display:block}
+.proposed .visit-intro{padding-block:28px}
+.proposed .visit-intro .rd-eyebrow,.proposed .finder header .rd-eyebrow{display:none}
+.proposed .finder{padding-top:24px}
+.proposed .finder h1{font-size:clamp(32px,3.5vw,53px)}
+.proposed .welcome .backdrop img{object-position:50% 36%}
+@media(min-width:761px){
+body.proposed .welcome .backdrop{width:60%}
+body.proposed .welcome:after{background:linear-gradient(90deg,#062f2c 40%,#062f2cf2 43%,#062f2c99 51%,transparent 65%)}
+body.proposed .welcome .intro{min-height:clamp(354px,29vw,445px)}
+}
+@media(max-width:760px){
+.proposed .photoIntro{grid-template-columns:1fr clamp(80px,24vw,132px);gap:12px;align-items:center}
+.proposed .photoIntro>div{display:contents}
+.proposed .photoIntro h1{grid-column:1;grid-row:1;margin:0!important;font-size:clamp(28px,7.7vw,38px)!important;overflow-wrap:anywhere}
+.proposed .photoIntro .pagePhoto{grid-column:2;grid-row:1;height:clamp(80px,24vw,132px);width:100%}
+.proposed .photoIntro p{grid-column:1/-1;margin:0 0 5px}
+.proposed .visit-intro,.proposed .intro7,.proposed .compact7{padding-top:18px}
+.proposed .welcome .backdrop img{object-position:50% 36%}
+}
+
+/* Interior pages share the home portrait with a shorter introduction. */
+.insideBanner{position:relative;isolation:isolate;overflow:hidden;background:#062f2c;color:#fffaf0}
+.insideBanner picture{display:block;position:absolute;inset:0 0 0 auto;width:min(59%,690px);z-index:-2}
+.insideBanner img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+.insideBanner picture:after{content:'';position:absolute;inset:-1px;background:linear-gradient(90deg,#062f2c 0%,#062f2ce6 10%,#062f2c77 29%,transparent 53%)}
+.bannerText{width:89%;max-width:1180px;margin:auto;display:flex;align-items:center;min-height:clamp(150px,14.4vw,202px);padding-block:16px}
+.proposed .insideBanner h1{position:relative;color:#fffaf0;font:600 clamp(42px,4.4vw,64px)/1.04 var(--serif);letter-spacing:-.025em;margin:0;max-width:55%;text-wrap:balance}
+.proposed .finderLead{margin:0 0 16px;color:#365652;font:400 17px/1.45 var(--grotesk)}
+.page-contact main{padding-bottom:16px}.page-contact main section.sx-contacts{padding-block:18px 5px}
+.page-contact main section.sx-contacts .rd-wrap{max-width:1180px}
+.page-contact main .people7{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.3vw,32px)}
+.page-contact .personInfo7{font-size:15px}.page-contact .personInfo7 strong{font-size:18px}
+.page-contact .personInfo7 .mail7{font-size:14px}
+body footer.quietFoot{background:#f0efe8;color:#244642;padding:0;border-top:1px solid #d4d9ce}
+.quietFoot>div{width:89%;max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;padding:15px 0}
+.quietFoot small,.quietFoot a{font:400 14px/1.4 var(--grotesk);color:#284e48}.quietFoot nav,.orgLinks{display:flex;flex-wrap:wrap;gap:8px 22px}.quietFoot a{display:inline-block;padding:9px 0;text-decoration:underline;text-underline-offset:3px}
+.aboutInner{width:89%;max-width:1180px;margin:auto;padding:clamp(22px,3vw,40px) 0}
+.aboutPart+.aboutPart .aboutInner{border-top:1px solid #daceb8}
+.aboutPart h2{font:600 clamp(30px,3vw,45px)/1.1 var(--serif);color:#143e39;margin:0 0 10px}
+.aboutLead{display:flex;justify-content:space-between;gap:28px;align-items:center}.aboutLead p,.annualIntro{font:400 17px/1.5 var(--grotesk);color:#355751;max-width:750px;margin:8px 0 12px}
+.aboutLead>.aboutLead,.aboutLead>div{min-width:0}
+.aboutLead>img{width:clamp(110px,17vw,240px);height:clamp(110px,12vw,162px);object-fit:cover;object-position:50% 30%;border-radius:8px}
+.aboutPart a,.yearJump,.annualIntro a{color:#075b51;text-decoration:underline;text-underline-offset:4px}
+.aboutPart .valueLine{font-weight:500;color:#12463e}.lifeTimeline>summary{display:list-item;width:fit-content;cursor:pointer;color:#11554d;font:500 16px/1.5 var(--grotesk);padding:10px 0}
+.yearJump{display:inline-block;padding:12px;margin-left:6px}
+.page-events #yearly header p{margin:12px auto 0;text-align:center}
+@media(max-width:990px){.page-contact main .people7{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+.bannerText{min-height:128px;width:90%}.proposed .insideBanner h1{font-size:clamp(31px,7.6vw,43px);max-width:52%}
+.insideBanner picture{width:61%}.insideBanner img{object-position:58% 32%}.insideBanner picture:after{background:linear-gradient(90deg,#062f2c,#062f2ce8 6%,#062f2c70 33%,transparent 56%)}
+.page-contact main .people7{grid-template-columns:1fr}.page-contact .person7{padding-block:10px}
+.page-contact main section.sx-contacts{padding-block:16px 4px}.quietFoot>div{gap:1px;padding-block:14px}.quietFoot small{font-size:13px}.quietFoot nav{gap:3px 16px}
+.aboutLead{align-items:flex-start;gap:12px}.aboutLead:has(>img){display:block}.aboutLead>img{display:none}
+.yearJump{margin:0;padding:10px 0}.annualIntro,.aboutLead p{font-size:16px}
+}
+@media(min-width:651px){.insideBanner picture{width:min(56%,570px)}.insideBanner img{object-position:50% 20%}}
+.sx-yearly .ev-list+h2{margin:2.5rem 0 1rem}
+
+/* Keep the shared footer at the page end, including on tall screens. */
+body.proposed {--mast-cream:#fffdf7;--mast-rule:#c79b54;--link-active:#824015;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+body.proposed > :is(header,main,footer){flex:none}
+body.proposed .mast.site-header {background-color:var(--mast-cream);border-bottom-color:var(--mast-rule)}
+body.proposed footer.quietFoot {margin-top:auto;background:var(--mast-cream);border-top:1px solid var(--mast-rule)}
+body.proposed .quietFoot nav a {color:#063f3b}
+.proposed .group-email {margin:.85rem 0 0;font:400 15px/1.5 var(--grotesk);color:#36564f}
+.proposed .group-email a {color:#066359}
+.proposed #young-adults {scroll-margin-top:9rem}
+body.proposed :is(#primary-nav,.quietFoot,.sx-contacts) a:is(:hover,:focus-visible){color:var(--link-active);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em}
+body.proposed #primary-nav a:is(:hover,:focus-visible)::after{background-color:var(--link-active)}
+body.proposed :is(#primary-nav,.quietFoot,.sx-contacts) a:focus-visible{outline:2px solid var(--link-active);outline-offset:3px}
+
+/* Place each heading in clear space beside the original photograph. */
+.proposed .insideBanner{--banner-color:#082f2c;--fade-width:52%;--photo-width:min(50%,540px);--photo-focus:50% 30%;background:var(--banner-color)}
+.proposed .insideBanner picture{width:var(--photo-width)}
+.proposed .insideBanner img{object-position:var(--photo-focus)}
+.proposed .insideBanner picture::after{background:linear-gradient(to right,var(--banner-color),transparent var(--fade-width))}
+.proposed .insideBanner:is(.title-center,.title-right) picture{inset:0 auto 0 0}
+.proposed .insideBanner:is(.title-center,.title-right) picture::after{background:linear-gradient(to left,var(--banner-color),transparent var(--fade-width))}
+.proposed .insideBanner.title-right .bannerText{justify-content:flex-end;text-align:right}
+.proposed .insideBanner.title-center .bannerText{justify-content:center;text-align:center}
+.proposed.page-find-a-center .insideBanner{--banner-color:#233e31;--photo-focus:50% 29%;--fade-width:47%}
+.proposed.page-events .insideBanner{--banner-color:#073735;--photo-width:min(50%,400px);--photo-focus:50% 45%}
+.proposed.page-about .insideBanner{--banner-color:#283734;--photo-width:min(39%,365px);--photo-focus:50% 20%}
+.proposed.page-contact .insideBanner{--banner-color:#163e39;--photo-width:min(50%,390px);--photo-focus:50% 38%}
+@media(max-width:650px){
+ body.proposed .insideBanner:not(.title-center){--photo-width:54%}
+ body.proposed .insideBanner.title-center{--photo-width:38%;--fade-width:45%}
+ .proposed .insideBanner.title-center .bannerText{justify-content:center}
+}
+body.proposed :is(#primary-nav,.quietFoot,.sx-contacts) a:is(:hover,:focus-visible){text-decoration-line:underline !important}
+
+.local7 label.field-label-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.proposed .local7 p{margin:0;font-size:clamp(18px,1.7vw,23px);line-height:1.4}
+.proposed .near7 .space7{padding-block:clamp(20px,3vw,36px)}
+.proposed .local7 input::placeholder{color:#52635d;opacity:1}
+@media(max-width:450px){.proposed .local7 form div{display:grid;grid-template-columns:1fr}.proposed .local7 button{min-height:44px}}
+body.proposed #primary-nav a:is(:hover,:focus-visible){text-decoration:none !important}
+.visit-reading{border-left:3px solid #b78d50;padding:2px 0 2px 20px;margin:0 0 2.2rem}.visit-reading h2{margin-top:0}.visit-reading p:last-child{margin-bottom:0}
+.page-what-to-expect .visit-intro .photoIntro p{font-family:var(--serif);font-size:clamp(24px,3.1vw,37px);line-height:1.22;max-width:31ch}
+/* Biography, teachings and the organization */
+.story7{color:#203b34}
+.story7 .lifeHero{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);background:#203833;color:#fff9e9;position:relative;min-height:300px}
+.lifeHero .heroPortrait{position:relative;min-height:clamp(275px,26vw,420px);overflow:hidden}
+.heroPortrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+.heroPortrait::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 73%,#203833)}
+.story7 .heroStory{align-self:center;max-width:650px;padding:clamp(25px,3vw,50px) 8%}
+.story7 .folio{font:600 13px/1.45 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;margin:0 0 15px}
+.heroStory .folio{color:#efce95}.heroStory .folio span{margin-inline:.3em}
+.story7 .heroStory h1{font:500 clamp(54px,6.6vw,96px)/.89 var(--serif);letter-spacing:-.025em;margin:0 0 19px;color:#fff9e9;text-transform:none}
+.story7 .heroStory>p:last-child{font:400 clamp(17px,1.6vw,21px)/1.45 var(--grotesk);color:#f5f0e5;max-width:43ch;margin:0}
+.story7 .lifePage,.story7 .storyInner{width:89%;max-width:1090px;margin:auto;padding:clamp(35px,5vw,66px) 0}
+.lifePage{display:grid;grid-template-columns:1.3fr 1fr;gap:8%}
+.story7 h2{font:500 clamp(32px,3.6vw,52px)/1.06 var(--serif);color:#153f37;letter-spacing:-.025em;margin:0 0 18px;text-transform:none}
+.story7 h3{font:500 clamp(22px,2vw,28px)/1.2 var(--serif);color:#204c43;margin:0 0 14px;text-transform:none}
+.story7 .lifePage p,.story7 .storyInner>p:not(.folio){font:400 18px/1.55 var(--grotesk);max-width:68ch;margin:0 0 15px}
+.story7 a{color:#075448;text-decoration:underline !important;text-underline-offset:.2em}
+.story7 a:is(:hover,:focus-visible){color:#824015}
+.lifeDates{border-inline-start:1px solid #c4b28e;padding-left:9%;align-self:start}
+.lifeDates dl{display:grid;grid-template-columns:auto 1fr;gap:13px 17px;margin:0}.lifeDates dt{font:600 22px/1.2 var(--serif);color:#76572c}.lifeDates dd{margin:0;font:400 16px/1.45 var(--grotesk)}
+.teachStory{background:#e9f0e9}.storyInner .folio{color:#65502e}.story7 .humanValues{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;margin:0 0 20px;padding:0}.humanValues li{border-bottom:1px solid #b19b70;padding-bottom:4px;font:500 21px/1.4 var(--serif)}
+.story7 .orgPaths{display:flex;flex-wrap:wrap;gap:8px 25px}.orgStory{border-bottom:1px solid #e1d9c9}
+@media(max-width:700px){.lifePage{grid-template-columns:1fr;gap:25px}.lifeDates{padding-left:16px}.story7 .lifeHero{min-height:0;grid-template-columns:40% 60%}.lifeHero .heroPortrait{min-height:268px}.heroStory .folio{font-size:10px;letter-spacing:.07em}.story7 .heroStory{padding:22px 7% 22px 4%}.story7 .heroStory h1{font-size:clamp(38px,9vw,60px)}.story7 .heroStory>p:last-child{font-size:16px}.heroPortrait img{object-position:49% 30%}.story7 .lifePage p,.story7 .storyInner>p:not(.folio){font-size:17px}}
+@media(max-width:1000px){body.proposed .mast .menu7{flex-direction:row;gap:6px}body.proposed .mast .menu7 span{order:1;width:7px;height:7px;border:0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}body.proposed .mast .menu7[aria-expanded=true] span{transform:translateY(2px) rotate(225deg)}}
+.proposed .location-source{font-size:14px;margin:22px 0 0;line-height:1.5}
+/* Keep the active menu above the dismissible backdrop. */
+body.proposed .mast.site-header:has(.menu7[aria-expanded="true"]){z-index:1100}
+.page-events .otherPrograms,.initiativeList{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.page-events .otherPrograms{padding-top:22px;margin-top:24px;border-top:1px solid #cccec2}
+.page-events .otherPrograms h3,.page-events .initiativeList h3{font:500 25px/1.16 var(--serif);margin:0 0 7px;text-transform:none;color:#16433d}
+.page-events :is(.otherPrograms,.initiativeList) p{font:400 16px/1.45 var(--grotesk);margin:0;max-width:46ch}
+.page-events :is(.otherPrograms,.initiativeList) a{color:#075448;text-decoration:underline !important;text-underline-offset:3px}
+.regionalInitiatives{background:#eef2e9}.regionalInitiatives .eventInner{width:89%;max-width:1180px;margin:auto;padding:clamp(26px,4vw,48px) 0}
+.page-events .regionalInitiatives h2{font:500 clamp(31px,3.4vw,46px)/1.1 var(--serif);margin:0 0 18px;color:#183e37}
+.page-events .initiativeList{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:650px){.page-events .otherPrograms,.page-events .initiativeList{grid-template-columns:1fr;gap:17px}}
+.page-what-to-expect .visitQuote{margin:16px 0 0;max-width:48ch}
+.page-what-to-expect .visitQuote blockquote{margin:0;padding:0;border:0;background:none;color:#fff9e9;font:500 clamp(26px,3vw,39px)/1.18 var(--serif)}
+.visitQuote figcaption{margin-top:12px;font:500 15px/1.4 var(--grotesk);color:#f0d6a6}
+.visitFaq{scroll-margin-top:1rem}.visitFaq dl{margin:20px 0 30px;max-width:75ch}
+.visitFaq dt{font:500 clamp(22px,2vw,27px)/1.2 var(--serif);color:#16463e;border-top:1px solid #d9d7c8;margin-top:18px;padding-top:15px}
+.visitFaq dd{margin:6px 0 0;font:400 17px/1.5 var(--grotesk)}
+.visitGuideLinks{border-top:1px solid #bfab83;padding-top:12px}.visitGuideLinks p{margin:5px 0}
+.proposed .finderLead a[href$="#faq"]{font-weight:600;text-decoration:underline !important;text-underline-offset:3px}
+@media(max-width:650px){.page-what-to-expect .photoIntro .visitQuote{grid-column:1/-1}}
+
+.firstWelcome{background:#123b34;color:#fffae9;border-bottom:2px solid #b99c69;overflow:hidden}
+.welcomeFrame{width:min(90%,1160px);margin:auto;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);grid-template-rows:auto auto;position:relative}
+.welcomeHeading{grid-column:1;grid-row:1;align-self:end;padding-top:clamp(25px,3.6vw,54px)}
+.firstWelcome .welcomeHeading h1{font:500 clamp(38px,4.6vw,70px)/1 var(--serif);margin:0 0 18px;color:#fff9e8;text-transform:none}
+.firstWelcome .welcomeHeading h2{font:500 19px/1.3 var(--grotesk);color:#f3ce8b;margin:0 0 4px;text-transform:none}
+.firstWelcome .welcomeHeading p{font:400 clamp(16px,1.5vw,20px)/1.45 var(--grotesk);max-width:43ch;margin:0;color:#fff9eb}
+.welcomePortrait{grid-column:2;grid-row:1/3;position:relative;min-width:0}
+.welcomePortrait img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:50% 40%;mask-image:linear-gradient(90deg,transparent,#000 23%,#000 90%,transparent)}
+.welcomeQuote{margin:19px 3vw clamp(25px,3.6vw,48px) 0;grid-column:1;grid-row:2;border-inline-start:2px solid #c6a466;padding-inline-start:17px}
+.firstWelcome .welcomeQuote blockquote{margin:0;padding:0;border:0;background:none;color:#fff7df;font:500 clamp(23px,2.2vw,33px)/1.17 var(--serif);max-width:37ch}
+.welcomeQuote figcaption{margin-top:8px;font:500 14px/1.4 var(--grotesk);color:#e8ca96}
+@media(max-width:650px){.welcomeFrame{width:100%;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.welcomeHeading{padding:23px 0 5px 6vw}.firstWelcome .welcomeHeading h1{margin-bottom:14px}.welcomePortrait{grid-row:1}.welcomePortrait img{object-position:50% 38%;mask-image:linear-gradient(to right,transparent,#000 20%);border-radius:0 0 0 45% / 0 0 0 15%}.welcomeQuote{grid-column:1/-1;margin:17px 6vw 25px;padding-inline-start:14px}}
+
+body.proposed .visitWelcome .newcomerIntro{flex-basis:100%;max-width:none;margin-bottom:.4rem}

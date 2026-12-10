@@ -1,0 +1,40 @@
+body.signature .mast{background:#fffdf7;border-bottom:2px solid #c79b54}
+body.signature .mastrow{--emblem:clamp(134px,11.4vw,156px);--gap:clamp(18px,2.2vw,36px);position:relative;width:89%;max-width:1320px;align-items:stretch;padding-left:calc(var(--emblem) + var(--gap));min-height:calc(var(--emblem) + 18px);justify-content:center}
+.signature .mast .identity{padding:14px 0 15px}
+.signature .mast .identity img{width:var(--emblem);height:auto;position:absolute;left:0;top:50%;transform:translateY(-50%)}
+.signature .identity>span{width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.signature .mast .identity strong{font:600 clamp(26px,2.55vw,40px)/1.06 var(--serif);letter-spacing:-.031em;color:#093f3b;text-wrap:balance}
+.signature .mast .identity small{text-align:left;display:block;font:400 clamp(14px,1.12vw,17px)/1.22 var(--grotesk);color:#31534f;letter-spacing:.01em;text-transform:none;border-left:1px solid #d9bc89;padding:2px 0 2px clamp(16px,1.8vw,32px);margin:0;white-space:nowrap}
+.signature .mast .identity small b{display:block;color:#885419;font:600 13px/1.35 var(--grotesk);letter-spacing:.17em;text-transform:uppercase;margin-bottom:4px}
+.signature .mast nav{background:none;border-top:1px solid #dccbac}
+.signature .mast nav ul{justify-content:space-between;gap:12px}
+.signature .mast nav a{font-size:clamp(16px,1.32vw,19px);padding:15px 0 11px;letter-spacing:.005em}
+.signature .mast nav a:after{bottom:3px;height:2px}
+@media(min-width:961px) and (max-width:1130px){
+body.signature .mastrow{width:94%;--emblem:128px;--gap:17px}
+.signature .mast .identity strong{font-size:26px}
+.signature .mast .identity small{font-size:13px}
+}
+@media(max-width:960px){
+body.signature .mastrow{--emblem:clamp(78px,15vw,114px);padding-left:0;width:94%;min-height:0;align-items:center;justify-content:space-between}
+.signature .mast .identity img{position:static;transform:none}
+.signature .mast .identity{padding:10px 0;gap:clamp(9px,2vw,20px)}
+.signature .identity>span{display:block}
+.signature .mast .identity strong{font-size:clamp(20px,3.55vw,30px)}
+.signature .mast .identity small{white-space:normal;border:0;padding:0;font-size:clamp(12px,2.1vw,16px);margin-top:6px}
+.signature .mast .identity small b{display:inline;font-size:.9em;letter-spacing:.09em}
+.signature .mast .identity small b:after{content:" · ";letter-spacing:0;color:#9a743a}
+.signature .mast .menu7{flex:none}
+.signature .mast nav{background:#fffdf7}
+}
+@media(max-width:550px){
+body.signature .mastrow{--emblem:clamp(72px,21.5vw,96px)}
+.signature .mast .identity strong{font-size:clamp(16px,4.75vw,23px);line-height:1.06;text-wrap:pretty}
+.signature .mast .identity small{font-size:clamp(11px,2.9vw,14px);margin-top:5px;line-height:1.25}
+.signature .mast .identity small b{display:block;margin-bottom:1px;letter-spacing:.12em}
+.signature .mast .identity small b:after{content:none}
+.signature .mast .menu7{padding:5px;min-width:44px}
+}
+@media(max-width:389px){
+body.signature .welcome h1{font-size:10.2vw}
+}
