@@ -61,3 +61,11 @@ body.proposed .regionHero figcaption a{color:#eed3a3;text-decoration:none!import
 body.proposed .regionHero figcaption a:is(:hover,:focus-visible){text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.2em}
 body.proposed .regionHero figcaption a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:540px){body.proposed .regionHero figcaption{display:block}body.proposed .regionHero figcaption cite{margin-top:2px}}
+
+/* Quotations in the body of a page share a type scale, rule and citation. */
+body.proposed figure.teachingQuote{margin:18px 0 22px;padding:2px 0 2px 16px;border-inline-start:2px solid #b99b64;max-width:70ch}
+body.proposed .teachingQuote blockquote{margin:0;padding:0;border:0;color:#184738;font:500 clamp(23px,2.4vw,32px)/1.22 var(--serif)}
+body.proposed .teachingQuote figcaption{margin:7px 0 0;color:#40554c;font:400 14px/1.45 var(--grotesk)}
+body.proposed .teachingQuote cite{font-style:normal}
+body.proposed .teachingQuote cite a{color:#195748;text-decoration:none!important}
+body.proposed .teachingQuote cite a:is(:hover,:focus-visible){text-decoration:underline!important}

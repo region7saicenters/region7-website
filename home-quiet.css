@@ -27,5 +27,3 @@
 .homeQuiet .welcomeFirst{margin:0 0 16px;color:#f7e3bd;font:500 clamp(21px,2.1vw,31px)/1.2 var(--serif)}
 
 .homeQuiet .welcomeWords h1{font-size:clamp(38px,5.5vw,83px)}.homeQuiet .welcomeWords h1 a{white-space:nowrap}@media(max-width:600px){.homeQuiet .welcomeWords h1{font-size:clamp(26px,6.2vw,38px)}.homeQuiet .welcomeInvitation{max-width:83%}.homeQuiet .welcomeWords{padding-top:72px}}
-
-.homeTeaching{margin:0 0 16px;padding:0}.homeQuiet .homeTeaching blockquote{margin:0;color:#194739;font:500 clamp(23px,2vw,30px)/1.18 var(--serif)}.homeTeaching figcaption{margin:6px 0 0;font:400 14px/1.4 var(--grotesk)}

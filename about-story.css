@@ -17,5 +17,3 @@
 .story7 .hero-about figure{position:relative}
 .story7 .hero-about figcaption cite a::after{content:"";position:absolute;inset:0}
 .story7 .hero-about figure:focus-within{outline:2px solid #efcf94;outline-offset:4px}
-
-.teachingQuote{margin:20px 0 26px;padding:4px 0 4px 18px;border-left:2px solid #b99b64;max-width:70ch}.teachingQuote blockquote{margin:0;color:#184738;font:500 clamp(23px,2.6vw,32px)/1.25 var(--serif)}.teachingQuote figcaption{margin:8px 0 0;color:#40554c;font-size:15px}
