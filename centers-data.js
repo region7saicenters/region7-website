@@ -6,10 +6,12 @@ window.R7_CENTERS = [
   "kind": "Center",
   "title": "Sri Sathya Sai Center of Central San Jose",
   "info": [
-   "Devotional Service: Sundays - 5 PM to 6:15 PM",
-   "Location: Center for Spiritual Living, 1195 Clark St, San Jose, CA",
-   "Sai Spiritual Education: Sundays - 3 PM to 4:30 PM (September to June)",
-   "For Service and Other Activities check center communication"
+   "Sundays at the Center for Spiritual Living, 1195 Clark St, San Jose, CA",
+   "3:15–4:30 pm · Sai Spiritual Education",
+   "3:30–4:30 pm · Parenting circle",
+   "3:45–4:45 pm · Study circle",
+   "4:50–6:15 pm · Devotional gathering",
+   "6:15–7:15 pm · Singing practice for the following week"
   ],
   "lat": 37.3111366,
   "lon": -121.8913987,
@@ -49,11 +51,9 @@ window.R7_CENTERS = [
   "kind": "Center",
   "title": "Sri Sathya Sai Center of Fremont",
   "info": [
-   "Location: 40086 Paseo Padre Pkwy, Fremont, CA",
-   "Meeting Time: Sundays 3 pm to 5:15 pm",
-   "3 to 4 pm - Study Circle, SSE, Parenting Circle",
-   "4:15 to 5:15 pm - Devotional Singing",
-   "2nd and 4th Thursday house bhajans virtual via zoom"
+   "Sundays, 2–6 pm · Age Well Center, 40086 Paseo Padre Pkwy, Fremont, CA",
+   "Second and last Saturdays, 6:30–7:30 pm · Devotional singing in homes",
+   "Check the center website for seasonal hours and class times."
   ],
   "lat": 37.5455262,
   "lon": -121.980857,
@@ -191,7 +191,7 @@ window.R7_CENTERS = [
   "kind": "Group",
   "title": "Sri Sathya Sai Group of San Bruno",
   "info": [
-   "Contact details: 650-504-8584"
+   "Call (650) 438-2108 to confirm the next meeting time and location."
   ],
   "lat": 37.632705,
   "lon": -122.449591,
@@ -203,8 +203,9 @@ window.R7_CENTERS = [
   "kind": "Center",
   "title": "Sri Sathya Sai Center of San Francisco",
   "info": [
-   "Location: 573 South Van Ness Ave San Francisco, CA 94110",
-   "Meeting: Thursdays 7 pm to 9:15 pm"
+   "Thursdays, 7–9:30 pm · 573 South Van Ness Ave, San Francisco, CA",
+   "7–8:15 pm · Devotional singing",
+   "8:30–9:30 pm · Study circle"
   ],
   "lat": 37.7639754,
   "lon": -122.417283,

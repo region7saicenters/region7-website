@@ -1,0 +1,34 @@
+.archiveNotice {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 18px;
+  width: min(89%, 1180px);
+  margin: 18px auto;
+  padding: 13px 16px;
+  box-sizing: border-box;
+  border: 1px solid #cbb98f;
+  border-radius: 5px;
+  background: #fff9e9;
+  color: #263f38;
+  font: 400 15px/1.45 var(--grotesk, sans-serif);
+}
+.archiveNotice strong { color: #73401f; }
+.archiveNotice a { color: #075649; text-underline-offset: 3px; }
+.archiveLegacyLink::after {
+  content: " · archived link";
+  font-size: .82em;
+  color: #765d45;
+}
+.archiveUnavailable {
+  color: #665f54;
+  text-decoration: none;
+}
+.archiveUnavailable::after {
+  content: " · unavailable in archive";
+  font-size: .82em;
+  color: #765d45;
+}
+@media (max-width: 700px) {
+  .archiveNotice { grid-template-columns: 1fr; }
+}
