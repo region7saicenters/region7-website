@@ -24,11 +24,11 @@ window.R7_EVENTS = {
   },
   {
    "id": "swami-birthday",
-   "title": "Swami's Birthday",
+   "title": "Sri Sathya Sai Baba’s Birthday",
    "month": 11,
    "day": 23,
    "skipYears": [2026],
-   "text": "Centers and the region celebrate Sri Sathya Sai Baba's Birthday each year."
+   "text": "Devotees gather for prayer, devotional singing, and service in honor of Sri Sathya Sai Baba’s birth."
   },
   {
    "id": "christmas",
@@ -60,18 +60,14 @@ window.R7_EVENTS = {
    "end": "2026-11-15",
    "text": "Regional 24-hour akhanda bhajan at Aria University, Milpitas.",
    "link": "https://region7saicenters.org/region7new/gab/",
-   "linkLabel": "GAB site 2026",
-   "live": true,
-   "liveLink": "https://www.youtube.com/playlist?list=PLZHVJt9iaNzE",
-   "liveLabel": "Recording",
-   "liveTitle": "SSSIO REGION 7 GAB - 2026"
+   "linkLabel": "GAB site 2026"
   },
   {
    "id": "swami-birthday-2026",
-   "title": "Swami's Birthday",
+   "title": "Sri Sathya Sai Baba’s Birthday",
    "start": "2026-11-21",
    "end": "2026-11-21",
-   "text": "Centers and the region celebrate Sri Sathya Sai Baba's Birthday each year."
+   "text": "Devotees gather for prayer, devotional singing, and service in honor of Sri Sathya Sai Baba’s birth."
   },
   {
    "id": "shivaratri-2027",

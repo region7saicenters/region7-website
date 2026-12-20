@@ -44,7 +44,7 @@
         for (const c of items) {
           const link = document.createElement('a');
           link.href = '#' + c.id;
-          link.textContent = c.name + ' →';
+          link.textContent = c.name;
           link.addEventListener('click', event => {
             event.preventDefault();
             window.R7Finder.select(c.id);

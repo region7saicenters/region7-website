@@ -14,6 +14,7 @@
     return L.divIcon({ className: 'r7-pin', html: svg, iconSize: [32, 42], iconAnchor: [16, 41], popupAnchor: [0, -36] });
   }
   function address(c) {
+    if (!c.info) return "";
     for (var i = 0; i < c.info.length; i++) {
       var m = /^Location:\s*(.*)$/i.exec(c.info[i]); if (m) return m[1];
     }

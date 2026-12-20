@@ -6,10 +6,7 @@
   const list = document.querySelector('.place-list');
   const status = document.querySelector('#match-count');
   const buttons = Array.from(document.querySelectorAll('[data-frame]'));
-  // Tri-Valley meets in a private home. Use the city reference point for discovery.
-  const pleasanton = window.R7_GEO?.cities['Pleasanton, CA'];
-  const byId = new Map(data.map(c => [c.id, c.id === 'tri-valley' && pleasanton
-    ? { ...c, lat: pleasanton[0], lon: pleasanton[1] } : c]));
+  const byId = new Map(data.map(c => [c.id, c]));
   const normalized = value => value.toLowerCase().normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const entries = Array.from(list.children, row => {
@@ -65,7 +62,7 @@
   function filter(area = 'all') {
     const text = input.value.trim();
     const key = normalized(text);
-    const zip = geography.zips[key];
+    const zip = /^\d{5}$/.test(key) ? geography.zips[key] : undefined;
     const origin = zip ? { label: (zip[0] ? zip[0] + ' ' : '') + key, point: zip.slice(1) } : places.get(key);
     if (!text) {
       const rows = entries.filter(e => areas[area](e.center));

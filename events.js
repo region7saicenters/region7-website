@@ -104,7 +104,7 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll('.js-calendar'), function (box) {
     var n = +box.getAttribute('data-months') || 12;
-    var stop = new Date(t.getFullYear(), t.getMonth() + n, 1);
+    var stop = new Date(t.getFullYear(), t.getMonth() + n, t.getDate());
     var list = upcoming(t, 999).filter(function (x) { return x.s < stop; });
     if (!list.length) return;
     var out = '', cur = null;

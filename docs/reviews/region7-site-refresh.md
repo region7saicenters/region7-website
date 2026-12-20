@@ -23,3 +23,21 @@ Seven of ten broken activity-archive destinations received confirmed replacement
 The archive retains 306 audio placements (270 unique legacy MP3 URLs), 35 video embeds, and 18 media dialogs. Only six MP3 endpoints were confirmed before the legacy host began timing out. Recheck availability and publication permission before promoting or migrating any archival recording.
 
 **Before retiring the old site or changing its DNS**, preserve the old media host or migrate and verify the recordings, images, and documents it serves. The archive preserves catalog records and links. It does not contain a backup of those assets. The worksheet includes source links and filenames so reviewers can distinguish recordings or documents with similar titles.
+
+## Final regional review and publication
+
+The 15 visitor pages are separate from the eight archive pages. Archived links are public to anyone who knows the URL. The review worksheet is not an asset backup. The website has no separate build step.
+
+### Regional decisions before merge
+
+- The review document asks for 12 centers and five groups. After removing Elk Grove, San Bruno, and Santa Cruz, the directory has 14 centers and four groups. Confirm the remaining roster and designations before stating a regional total. Mount Shasta and Reno are labeled as groups in the [U.S. finder](https://sathyasai.us/find-sai-centers). [Mount Shasta](https://mtshasta.sathyasai.us/home) describes itself as a center.
+- [Greater Sacramento](https://sacramento.sathyasai.us/) publishes alternate Sunday meetings at Laxmi Narayan Temple. Its marker matches the national directory. [San Jose](https://www.saiuniverse.com/devotion.htm) describes online meetings, while older directories list different in-person venues. Confirm San Jose, West San Jose, Evergreen, Monterey Peninsula, and Stockton before restoring street directions. Their listings use area markers and the regional contact page.
+- Confirm the remaining locations, schedules, public phone numbers and officer email addresses with the people listed. Confirm publication rights for photos and archive media. Older commits and copies of the preview may retain outdated details.
+
+### Release sequence
+
+1. Verify the current Pages source before merging. At review time a merge to main publishes the project preview from the root of that branch. Record the prior main commit and current DNS targets for rollback. Keep the legacy site and its asset host available.
+2. After approval, merge and verify the Pages build, project-path navigation, city and ZIP search, old bookmarks, calendar, and archive links. The preview asks crawlers not to index visitor pages.
+3. Confirm the intended hostname and domain ownership with the national site administrator. With explicit approval, configure GitHub Pages and DNS, then verify the HTTPS certificate, redirects and route behavior. Confirm any other preview host stays out of search.
+4. Only when the public hostname works over HTTPS, switch the canonical, social and structured URLs, robots sitemap reference and all 15 sitemap entries. Remove the preview indexing restriction from visitor pages only. Keep the archive and redirects out of the sitemap. Recheck the homepage, contact links, finder and calendar on mobile and desktop.
+5. If the cutover fails, restore the recorded domain settings and previous working site. Revert the release through a reviewed commit if needed. Do not retire the old media host until its files have been copied and checked.

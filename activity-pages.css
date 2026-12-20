@@ -205,6 +205,16 @@
 .activity-link-list span { color: #5b716d; font: 400 14px/1.4 var(--grotesk); text-align: right; }
 
 @media (max-width: 860px) {
+  .activity-nav { position: static; }
+  .activity-nav-inner {
+    width: 94%;
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
+    gap: 2px 4px;
+  }
+  .activity-nav a { padding: 10px 9px; }
+
   .activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .activity-card,
   .activity-card:nth-child(4),
@@ -215,7 +225,7 @@
 }
 
 @media (max-width: 560px) {
-  .activity-nav-inner { width: 94%; }
+
   .activity-grid { grid-template-columns: 1fr; }
   .activity-card:last-child { grid-column: auto; width: auto; }
   .activity-library > summary { align-items: flex-start; flex-direction: column; padding: 20px; }

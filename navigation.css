@@ -224,3 +224,14 @@ body.proposed .mast.site-header:has(.menu7[aria-expanded="true"]){z-index:1100}
 @media(max-width:650px){.welcomeFrame{width:100%;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.welcomeHeading{padding:23px 0 5px 6vw}.firstWelcome .welcomeHeading h1{margin-bottom:14px}.welcomePortrait{grid-row:1}.welcomePortrait img{object-position:50% 38%;mask-image:linear-gradient(to right,transparent,#000 20%);border-radius:0 0 0 45% / 0 0 0 15%}.welcomeQuote{grid-column:1/-1;margin:17px 6vw 25px;padding-inline-start:14px}}
 
 body.proposed .visitWelcome .newcomerIntro{flex-basis:100%;max-width:none;margin-bottom:.4rem}
+
+/* Keep the FAQ heading in the same voice as the other visitor sections. */
+body.proposed .visitFaq h2 {
+  color: #153f37;
+  font: 500 clamp(28px, 3.2vw, 42px)/1.12 var(--serif);
+  text-wrap: balance;
+}
+body.proposed :where(a, button, summary, input):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
