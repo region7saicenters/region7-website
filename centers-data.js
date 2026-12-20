@@ -18,21 +18,6 @@ window.R7_CENTERS = [
   "directions": true
  },
  {
-  "id": "elk-grove",
-  "name": "Elk Grove",
-  "kind": "Center",
-  "title": "Sri Sathya Sai Center of Elk Grove",
-  "info": [
-   "Location: 7495 Elder Creek Rd, Sacramento, CA",
-   "Please call (916) 317-5564 or email elkgrove_sai@yahoo.com for directions and parking instructions.",
-   "Devotion: Thursdays 7:30 pm to 9:15 pm",
-   "SSE: Sundays 10:30 am - 11:30 am"
-  ],
-  "lat": 38.5106237,
-  "lon": -121.4161808,
-  "directions": true
- },
- {
   "id": "evergreen",
   "name": "Evergreen",
   "kind": "Group",
@@ -186,18 +171,6 @@ window.R7_CENTERS = [
   "directions": true
  },
  {
-  "id": "san-bruno",
-  "name": "San Bruno",
-  "kind": "Group",
-  "title": "Sri Sathya Sai Group of San Bruno",
-  "info": [
-   "Call (650) 438-2108 to confirm the next meeting time and location."
-  ],
-  "lat": 37.632705,
-  "lon": -122.449591,
-  "directions": false
- },
- {
   "id": "san-francisco",
   "name": "San Francisco",
   "kind": "Center",
@@ -223,19 +196,6 @@ window.R7_CENTERS = [
   ],
   "lat": 37.3823586,
   "lon": -121.9971944,
-  "directions": true
- },
- {
-  "id": "santa-cruz",
-  "name": "Santa Cruz",
-  "kind": "Center",
-  "title": "Sri Sathya Sai Center of Santa Cruz",
-  "info": [
-   "Location: Shambhala Center 920 41st Ave Santa Cruz, CA 95062",
-   "Meeting Time: Sundays 5:30 pm to 7 pm"
-  ],
-  "lat": 36.9654708,
-  "lon": -121.9643504,
   "directions": true
  },
  {
