@@ -5,6 +5,7 @@
   const input = document.querySelector('#place-query');
   const list = document.querySelector('.place-list');
   const status = document.querySelector('#match-count');
+  const regionalSummary = status.textContent;
   const buttons = Array.from(document.querySelectorAll('[data-frame]'));
   const byId = new Map(data.map(c => [c.id, c]));
   const normalized = value => value.toLowerCase().normalize('NFD')
@@ -66,7 +67,8 @@
     const origin = zip ? { label: (zip[0] ? zip[0] + ' ' : '') + key, point: zip.slice(1) } : places.get(key);
     if (!text) {
       const rows = entries.filter(e => areas[area](e.center));
-      display(rows, rows.length === 1 ? '1 location' : rows.length + ' centers and groups', area);
+      const areaSummary = rows.length === 1 ? '1 location' : rows.length + ' locations';
+      display(rows, area === 'all' ? regionalSummary : areaSummary, area);
     } else if (origin) {
       const ranked = entries.map(e => ({ ...e, distance: miles(origin.point, e.center) }))
         .sort((a,b) => a.distance - b.distance);

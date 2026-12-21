@@ -28,9 +28,9 @@ The archive retains 306 audio placements (270 unique legacy MP3 URLs), 35 video 
 
 The 15 visitor pages are separate from the eight archive pages. Archived links are public to anyone who knows the URL. The review worksheet is not an asset backup. The website has no separate build step.
 
-### Regional decisions before merge
+### Regional follow-up before the custom domain launch
 
-- The review document asks for 12 centers and five groups. After removing Elk Grove, San Bruno, and Santa Cruz, the directory has 14 centers and four groups. Confirm the remaining roster and designations before stating a regional total. Mount Shasta and Reno are labeled as groups in the [U.S. finder](https://sathyasai.us/find-sai-centers). [Mount Shasta](https://mtshasta.sathyasai.us/home) describes itself as a center.
+- Home, About and Find a Center use the regional reviewer’s count of 12 centers and five groups. After removing Elk Grove, San Bruno, and Santa Cruz, the directory still has 18 searchable listings classified as 14 centers and four groups. Reconcile those listings with the regional roster before the custom domain launch. No further listing was dropped or reclassified without confirmation. Mount Shasta and Reno are labeled as groups in the [U.S. finder](https://sathyasai.us/find-sai-centers). [Mount Shasta](https://mtshasta.sathyasai.us/home) describes itself as a center.
 - [Greater Sacramento](https://sacramento.sathyasai.us/) publishes alternate Sunday meetings at Laxmi Narayan Temple. Its marker matches the national directory. [San Jose](https://www.saiuniverse.com/devotion.htm) describes online meetings, while older directories list different in-person venues. Confirm San Jose, West San Jose, Evergreen, Monterey Peninsula, and Stockton before restoring street directions. Their listings use area markers and the regional contact page.
 - Confirm the remaining locations, schedules, public phone numbers and officer email addresses with the people listed. Confirm publication rights for photos and archive media. Older commits and copies of the preview may retain outdated details.
 

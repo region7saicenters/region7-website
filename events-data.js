@@ -27,7 +27,6 @@ window.R7_EVENTS = {
    "title": "Sri Sathya Sai Baba’s Birthday",
    "month": 11,
    "day": 23,
-   "skipYears": [2026],
    "text": "Devotees gather for prayer, devotional singing, and service in honor of Sri Sathya Sai Baba’s birth."
   },
   {
@@ -60,14 +59,16 @@ window.R7_EVENTS = {
    "end": "2026-11-15",
    "text": "Regional 24-hour akhanda bhajan at Aria University, Milpitas.",
    "link": "https://region7saicenters.org/region7new/gab/",
-   "linkLabel": "GAB site 2026"
+   "linkLabel": "2026 program archive"
   },
   {
-   "id": "swami-birthday-2026",
-   "title": "Sri Sathya Sai Baba’s Birthday",
+   "id": "regional-birthday-celebration-2026",
+   "title": "Regional Birthday Celebration",
    "start": "2026-11-21",
    "end": "2026-11-21",
-   "text": "Devotees gather for prayer, devotional singing, and service in honor of Sri Sathya Sai Baba’s birth."
+   "text": "Region 7 celebrates Sri Sathya Sai Baba’s November 23 birthday at Resham Event Center in Fremont.",
+   "link": "https://region7saicenters.org/region7new/birthday/",
+   "linkLabel": "2026 regional program"
   },
   {
    "id": "shivaratri-2027",

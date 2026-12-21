@@ -23,6 +23,7 @@
 .proposed .intro7 .rd-hero-lead,.compact7 p,.proposed .team7 p{color:#395853;font:400 17px/1.5 var(--grotesk);margin:4px 0 10px;max-width:800px}
 .compact7 nav,.quick7,.proposed .visit-paths{display:flex;flex-wrap:wrap;gap:10px 25px}
 .compact7 nav{margin:15px 0 0}
+.compact7 .rd-btn[hidden]{display:none}
 .proposed .compact7 a,.proposed .team7 a,.proposed .mail7,.quick7 a,.portal7 a{color:#066359;text-decoration:underline;text-underline-offset:3px}
 .proposed .rd-sec,.proposed .visit-block{padding-block:30px}
 .proposed .sx-contacts{padding:15px 0;background:none}
