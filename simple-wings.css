@@ -1,0 +1,7 @@
+.simpleWing{width:min(88%,780px);margin:0 auto;padding:clamp(24px,4vw,54px) 0;color:#25453d}
+.simpleWing section{margin:0 0 24px;scroll-margin-top:10rem}
+.simpleWing h2{font:500 clamp(26px,3vw,37px)/1.12 var(--serif);color:#164539;margin:0 0 6px}
+.simpleWing p,.simpleWing aside,.simpleWing section>a{font:400 17px/1.55 var(--grotesk);margin:0}
+.simpleWing a{color:#155849;text-decoration:underline!important;text-underline-offset:.18em}
+.simpleWing a:is(:hover,:focus-visible){color:#793f1e}
+.simpleWing aside{padding-top:14px;border-top:1px solid #ccc4b2}
