@@ -16,10 +16,10 @@ body.proposed .rhAfter p{margin:0;font:400 17px/1.45 var(--grotesk);max-width:75
 body.proposed .rhAfter h2{margin:0;font:500 28px/1.2 var(--serif);color:#153f37}.rhAfter.visitWelcome{border-bottom:1px solid #d5c7ac}
 @media(max-width:650px){
  body.proposed .regionHero{--hero-size:260px}
- .rhPicture{width:43%}.rhPicture img{mask-image:linear-gradient(to right,transparent,#000 21%)}.regionHero.portrait-left img{mask-image:linear-gradient(to left,transparent,#000 21%)}
+ .rhPicture{width:43%}.rhPicture img{mask-image:linear-gradient(to right,transparent 10%,#000 30%)}.regionHero.portrait-left img{mask-image:linear-gradient(to left,transparent 7%,#000 29%)}
  .rhText{width:64%}.portrait-left .rhText{padding-left:3%}
  body.proposed .regionHero h1{font-size:clamp(31px,7.3vw,44px)}
- body.proposed .regionHero blockquote{font-size:clamp(18px,4.5vw,21px)}body.proposed .regionHero figcaption{font-size:13px}
+ body.proposed .regionHero blockquote{font-size:clamp(18px,4.5vw,21px);text-wrap:balance}body.proposed .regionHero figcaption{font-size:13px}
  body.proposed .rhAfter{gap:6px 16px}
 }
 body.proposed .tab-panel .intro7{padding:22px 0 15px;background:transparent;color:#163f36}
@@ -60,7 +60,7 @@ body.proposed .regionHero figcaption .citation-speaker+cite::before{content:"·"
 body.proposed .regionHero figcaption a{color:#eed3a3;text-decoration:none!important;overflow-wrap:anywhere}
 body.proposed .regionHero figcaption a:is(:hover,:focus-visible){text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.2em}
 body.proposed .regionHero figcaption a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-@media(max-width:540px){body.proposed .regionHero figcaption{display:block}body.proposed .regionHero figcaption cite{margin-top:2px}}
+@media(max-width:540px){body.proposed .regionHero figcaption{display:block}body.proposed .regionHero figcaption cite{margin-top:2px}body.proposed .regionHero figcaption .citation-speaker+cite::before{content:none}}
 
 /* Quotations in the body of a page share a type scale, rule and citation. */
 body.proposed figure.teachingQuote{margin:18px 0 22px;padding:2px 0 2px 16px;border-inline-start:2px solid #b99b64;max-width:70ch}
