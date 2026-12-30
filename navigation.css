@@ -96,7 +96,14 @@ body.proposed .welcome .intro{min-height:clamp(354px,29vw,445px)}
 .proposed .finderLead{margin:0 0 16px;color:#365652;font:400 17px/1.45 var(--grotesk)}
 .page-contact main{padding-bottom:16px}.page-contact main section.sx-contacts{padding-block:18px 5px}
 .page-contact main section.sx-contacts .rd-wrap{max-width:1180px}
-.page-contact main .people7{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.3vw,32px)}
+.page-contact main .people7{grid-template-columns:repeat(var(--columns,3),minmax(0,1fr));gap:0 clamp(16px,2vw,28px)}
+.page-contact .youngAdults{--columns:4}
+@media(min-width:1101px){
+  .page-contact .officerLeads{--columns:5}
+  .page-contact main .people7{margin-inline:auto}
+  .page-contact .youngAdults{width:94%}
+  .page-contact :is(.coordinators,.webmasters){width:78%}
+}
 .page-contact .personInfo7{font-size:15px}.page-contact .personInfo7 strong{font-size:18px}
 .page-contact .personInfo7 .mail7{font-size:14px}
 body footer.quietFoot{background:#f0efe8;color:#244642;padding:0;border-top:1px solid #d4d9ce}
